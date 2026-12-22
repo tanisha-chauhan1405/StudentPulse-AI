@@ -1,0 +1,16 @@
+{
+  "name": "studentpulse-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-Powered Student Success, Skill & Career Readiness Platform (MERN + Gemini API)",
+  "private": true,
+  "scripts": {
+    "dev": "node start-dev.js",
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "eval:ai": "npm run eval:ai --prefix server"
+  }
+}
